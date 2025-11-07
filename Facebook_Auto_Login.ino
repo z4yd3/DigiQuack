@@ -1,5 +1,5 @@
 #include "DigiKeyboard.h"
-
+//Tested on Windows 11 and 10
 //This will Work on Chrome
 //It will open incognito to login your Facebook
 
